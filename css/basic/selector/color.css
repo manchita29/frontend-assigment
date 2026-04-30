@@ -1,0 +1,19 @@
+#p1{
+    color: rgb(255, 15, 0);
+    text-transform: uppercase;
+    text-transform: none;
+}
+#p2{
+    color: rgba(0, 255, 15);
+    text-align: center;
+    word-spacing: 10px;
+    line-height: 20px;
+}
+#p3{
+    color: #000fFF;
+    text-indent: 60px;
+    line-height: 30px;
+}
+#p5{
+    text-decoration: underline; 
+}

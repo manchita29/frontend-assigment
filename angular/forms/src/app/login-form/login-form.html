@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>login form</h1>
+    <h1>Login Form</h1>
+
+<form #loginForm="ngForm" (ngSubmit)="onLogin(loginForm)">
+
+  <div>
+    <label>Username:</label>
+    <input 
+      type="text" 
+      name="username" 
+      ngModel 
+      required 
+      minlength="3"
+      #userRef="ngModel">
+  </div>
+
+  @if ((userRef.touched || loginForm.submitted) && userRef.errors?.['required']) {
+    <p style="color:red;">Username is required</p>
+  }
+
+  @if ((userRef.touched || loginForm.submitted) && userRef.errors?.['minlength']) {
+    <p style="color:red;">Minimum 3 characters required</p>
+  }
+
+  <div>
+    <label>Email:</label>
+    <input 
+      type="email" 
+      name="email" 
+      ngModel 
+      required
+      #emailRef="ngModel">
+  </div>
+
+  @if ((emailRef.touched || loginForm.submitted) && emailRef.errors?.['required']) {
+    <p style="color:red;">Email is required</p>
+  }
+
+  @if ((emailRef.touched || loginForm.submitted) && emailRef.errors?.['email']) {
+    <p style="color:red;">Invalid email</p>
+  }
+
+  <div>
+    <label>Password:</label>
+    <input 
+      type="password" 
+      name="password" 
+      ngModel 
+      required 
+      minlength="6"
+      #passRef="ngModel">
+  </div>
+
+  @if ((passRef.touched || loginForm.submitted) && passRef.errors?.['required']) {
+    <p style="color:red;">Password is required</p>
+  }
+
+  @if ((passRef.touched || loginForm.submitted) && passRef.errors?.['minlength']) {
+    <p style="color:red;">Minimum 6 characters required</p>
+  }
+
+  <br>
+
+  <button type="submit" [disabled]="loginForm.invalid">
+    Login
+  </button>
+
+  <p>
+    Don't have an account? 
+    <a href="#">Sign Up</a>
+  </p>
+
+</form>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        main{
+            height: 90vh;
+            width: 70%;
+            border: 2px solid slateblue;
+            background-color: aquamarine;
+            margin: auto;
+            
+             display: flex;
+             gap: 3px;
+            flex-direction: row;
+        }
+         section{
+            height: 100px;
+            width: 100px;
+            background-color: rgb(208, 205, 205);
+            border: 2px solid black;
+            align-content: center;
+           
+        }
+        @media(max-width: 500px) and (min-width:300px)
+        {
+            main{
+                display: flex;
+            flex-direction: column;
+            
+            }
+            
+        }
+       
+    </style>
+</head>
+<body>
+    <main>
+<section class="box box1">1</section>
+<section class="box box2">2</section>
+<section class="box box3">3</section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<h1>Reactive Form</h1>
+
+<form [formGroup]="form" (ngSubmit)="handleform()">
+
+  <!-- NAME -->
+  <input type="text" placeholder="Name" formControlName="name">
+  @if(form.get('name')?.touched && form.get('name')?.errors?.['required']){
+    <small>Name is required</small>
+  }
+
+  <br><br>
+
+  <!-- EMAIL -->
+  <input type="email" placeholder="Email" formControlName="email">
+  @if(form.get('email')?.touched && form.get('email')?.errors?.['required']){
+    <small>Email required</small>
+  }
+  @if(form.get('email')?.errors?.['email']){
+    <small>Invalid email</small>
+  }
+
+  <br><br>
+
+  <!-- GENDER -->
+  <p>Gender:</p>
+  <input type="radio" value="male" formControlName="gender"> Male
+  <input type="radio" value="female" formControlName="gender"> Female
+  <input type="radio" value="other" formControlName="gender"> Other
+
+  @if(form.get('gender')?.touched && form.get('gender')?.errors?.['required']){
+    <small>Gender required</small>
+  }
+
+  <br><br>
+
+  <!-- COUNTRY -->
+  <select formControlName="country">
+    <option value="">Select</option>
+    <option value="india">India</option>
+    <option value="usa">USA</option>
+    <option value="uk">UK</option>
+  </select>
+
+  <br><br>
+
+  <!-- SKILLS -->
+  <p>Skills:</p>
+  <input type="checkbox" value="HTML" (change)="handleChange($event)"> HTML
+  <input type="checkbox" value="CSS" (change)="handleChange($event)"> CSS
+  <input type="checkbox" value="JS" (change)="handleChange($event)"> JS
+
+  <br><br>
+
+  <button type="submit">Submit</button>
+  <button type="button" (click)="resetForm()">Reset</button>
+
+</form>
+
+<hr>
+<pre>{{ form.value }}</pre>

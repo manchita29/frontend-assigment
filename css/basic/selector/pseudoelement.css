@@ -1,0 +1,32 @@
+#element::after
+{
+    content: " we are targeting after the element";
+}
+#ele::before
+{
+    content: " We are targeting before the element";
+}
+#ele::first-line
+{
+    color: red;
+}
+#ele::first-letter
+{
+    color: rgb(76, 0, 255);
+}
+#element::selection
+{
+    background-color: rgb(255, 0, 234);
+    color: rgb(6, 5, 5);
+}
+ul li::marker
+{
+    color: rgb(255, 0, 0);
+}
+a[target]{
+    background-color: rgb(0, 255, 81);
+
+}
+div[title]{
+    background: #ab1616;
+}

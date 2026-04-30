@@ -1,0 +1,53 @@
+<!-- 1. Show / Hide Paragraph -->
+<button (click)="togglePara()">Show / Hide</button>
+
+<p *ngIf="showPara; else noData">
+  Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eos iste itaque fugit, ad dolorem molestiae blanditiis iusto, magni illo minima placeat consequuntur perferendis magnam quod illum, facilis error? Deleniti, accusamus?
+</p>
+
+<ng-template #noData>
+  <p>Paragraph is hidden</p>
+</ng-template>
+
+<hr>
+
+<!-- 2. Dynamic List Rendering -->
+<h3>Fruits List</h3>
+
+<ul>
+  <li *ngFor="let fruit of fruits; let i = index; let first = first; let last = last">
+    {{i}} - {{fruit}}
+    <span *ngIf="first">(First)</span>
+    <span *ngIf="last">(Last)</span>
+  </li>
+</ul>
+
+<hr>
+
+<!-- 3. Empty List Handling -->
+<h3>Empty List Check</h3>
+
+<p *ngIf="emptyList.length > 0; else noList">
+  Data Available
+</p>
+
+<ng-template #noList>
+  <p>No Data Available</p>
+</ng-template>
+
+<hr>
+
+<!-- 4. Conditional Styling -->
+<h3 [ngClass]="marks > 50 ? 'pass' : 'fail'">
+  Marks: {{marks}}
+</h3>
+
+<hr>
+
+<!-- 5. Inline Styling -->
+<h3 [ngStyle]="{'font-size.px': fontSize}">
+  Dynamic Font Size Text
+</h3>
+
+<button (click)="increaseFont()">Increase Font</button>
+<button (click)="decreaseFont()">Decrease Font</button>

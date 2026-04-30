@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+.cont{
+    position:relative;
+    width: 500px;
+    height: 500px;
+}
+.card{
+    position: absolute;
+    height: 300px;
+    width: 200px;
+    
+}
+.card1{
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+.card2{
+    top: 40px;
+    left: 80px;
+    z-index: 2;
+}
+.card3{
+    top: 80px;
+    left: 160px;
+    z-index: 3;
+
+}
+.card:hover{
+   
+    z-index: 10;}
+
+nav{
+    height: 50px;
+    width: 100%;
+    background-color: rgb(225, 232, 176);
+    position:fixed;
+    top: 0;
+
+}
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    padding: 10px;
+}
+
+
+
+    </style>
+<body>
+    <nav>
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+   
+    <div class="cont">
+        <img src="https://c8.alamy.com/comp/2M7G8DP/white-flowers-of-blooming-tree-in-springtime-black-and-white-inmage-with-selected-green-colour-2M7G8DP.jpg" class="card card1" alt="">
+        <img src="https://thumbs.dreamstime.com/b/landscape-image-showing-road-side-view-mountains-uttarakhand-india-amazing-nature-image-consisting-beautiful-217714203.jpg" class="card card2" alt="">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVSJ2pVptzPjeg8UuwIlnbNDTiPMZ-j7XS9w&s" class="card card3" alt="">
+        
+
+    </div>
+</body>
+</html>

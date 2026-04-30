@@ -1,0 +1,30 @@
+<h2>User Table</h2>
+
+<table >
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Age</th>
+      <th>City</th>
+      <th>Salary</th>
+      <th>dis</th>
+      
+    </tr>
+  </thead>
+
+  <tbody>
+    @for (user of users; track $index) {
+      <tr class="border">
+        <td>{{ user.name |titlecase}}</td>
+        <td>{{ user.age }}</td>
+        <td>{{ user.city|uppercase }}</td>
+        <td>{{ user.salary |currency:'INR' }}</td>
+        <td>{{ user.dis|slice:0:10}}</td>
+      </tr>
+    }
+  </tbody>
+</table>
+<h3>{{ users | json}}</h3>
+
+<input type="text" (input)="changenob($event)">
+

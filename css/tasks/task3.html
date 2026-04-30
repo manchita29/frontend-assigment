@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Card</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Fraunces:wght@700&display=swap');
+
+body {
+  height: 100vh;
+  background: #f2ebe3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Card Layout */
+.card {
+  display: flex;
+  max-width: 600px;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Left Image */
+.card img {
+  width: 50%;
+  object-fit: cover;
+}
+
+/* Right Content */
+.content {
+  padding: 30px;
+  width: 50%;
+}
+
+/* Perfume Tag */
+.tag {
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #6c7289;
+  margin-bottom: 15px;
+}
+
+/* Title */
+.content h1 {
+  font-family: 'Fraunces', serif;
+  font-size: 26px;
+  color: #1c232b;
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+/* Description */
+.desc {
+  font-size: 14px;
+  color: #6c7289;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Price */
+.price {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.price .new {
+  font-family: 'Fraunces', serif;
+  font-size: 28px;
+  color: #3c8067;
+}
+
+.price .old {
+  text-decoration: line-through;
+  color: #6c7289;
+  font-size: 14px;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #3c8067;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+button:hover {
+  background: #1a4032;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+  <!-- Left Image -->
+  <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=800" alt="perfume">
+
+  <!-- Right Content -->
+  <div class="content">
+    
+    <div class="tag">PERFUME</div>
+
+    <h1>
+      Gabrielle <br>
+      Essence Eau <br>
+      De Parfum
+    </h1>
+
+    <p class="desc">
+      A floral, solar and voluptuous interpretation composed by 
+      Olivier Polge, Perfumer-Creator for the House of CHANEL.
+    </p>
+
+    <div class="price">
+      <span class="new">$149.99</span>
+      <span class="old">$169.99</span>
+    </div>
+
+    <button>
+      🛒 Add to Cart
+    </button>
+
+  </div>
+
+</div>
+
+</body>
+</html>

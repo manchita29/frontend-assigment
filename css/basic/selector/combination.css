@@ -1,0 +1,19 @@
+div p strong{
+    color: red;
+}
+div>p>strong{
+    background-color: rgb(76, 232, 33);
+    color: rgb(224, 64, 101);
+    text-align: center;
+}
+
+h1~p{
+    background-color: rgb(255, 213, 0);
+    color: rgb(39, 30, 30);
+    text-align: center;
+}
+div h1+p{
+    background-color: rgb(255, 213, 0);
+    color: rgb(39, 30, 30);
+    text-align: center;
+}

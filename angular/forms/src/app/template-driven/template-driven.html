@@ -1,0 +1,77 @@
+<h1>Template Driven Form</h1>
+
+<form (ngSubmit)="onSubmit(myForm)" #myForm="ngForm">
+
+  <section>
+    <label for="name">Name: </label>
+    <input 
+      type="text" 
+      id="name" 
+      name="name" 
+      ngModel 
+      required 
+      minlength="3" 
+      #nameRef="ngModel">
+  </section>
+
+  @if ((nameRef.touched || myForm.submitted) && nameRef.errors) {
+
+    @if (nameRef.errors?.['required']) {
+      <p style="color:red;">Name is required</p>
+    }
+
+    @if (nameRef.errors?.['minlength']) {
+      <p style="color:red;">Minimum 3 characters required</p>
+    }
+
+
+  }
+
+  <section>
+    <label for="email">Enter Email: </label>
+    <input 
+      type="email" 
+      id="email" 
+      name="email" 
+      ngModel 
+      required 
+      #emailRef="ngModel">
+  </section>
+
+  @if ((emailRef.touched || myForm.submitted) && emailRef.errors?.['required']) {
+    <p style="color:red;">Email is required</p>
+  }
+
+  @if ((emailRef.touched || myForm.submitted) && emailRef.errors?.['email']) {
+    <p style="color:red;">Invalid email format</p>
+  }
+
+  <!-- GENDER -->
+  <p>Select a gender:</p>
+  <input type="radio" name="gender" value="male" ngModel required> Male
+  <input type="radio" name="gender" value="female" ngModel required> Female
+  <input type="radio" name="gender" value="other" ngModel required> Other
+
+  <!-- COUNTRY -->
+  <p>Select your country:</p>
+  <select name="country" ngModel required>
+    <option value="">Select</option>
+    @for (data of countrys; track data.countryCode) {
+      <option [value]="data.countryCode">{{data.countryName}}</option>
+    }
+  </select>
+
+  <!-- SKILLS -->
+  <p>Select your skills:</p>
+
+  <input type="checkbox" value="html" (change)="handleclick($event)"> HTML
+  <input type="checkbox" value="css" (change)="handleclick($event)"> CSS
+  <input type="checkbox" value="javascript" (change)="handleclick($event)"> JavaScript
+
+  <br><br>
+
+  <!-- BUTTONS -->
+  <button type="submit" [disabled]="myForm.invalid">Submit</button>
+  <button type="reset">Reset</button>
+
+</form>

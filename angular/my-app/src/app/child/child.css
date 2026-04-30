@@ -1,0 +1,26 @@
+  .image{
+    height: 20%;
+    width: 100%;
+    border: solid black;
+
+
+}
+.body{
+   height: 100%;
+   padding: 10%;
+    width: 100%;
+    border: solid black;
+}
+.domain{
+     height: 10%;
+    width: 100%;
+    border: solid black;
+
+
+}
+footer{
+     height: 10%;
+    width: 100%;
+    border: solid black;
+
+}

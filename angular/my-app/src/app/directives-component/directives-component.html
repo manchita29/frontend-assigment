@@ -1,0 +1,66 @@
+<p [ngClass]="'paraClass'">
+    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati cumque quibusdam nulla error rerum magni vel sunt soluta neque fugit sapiente minima nesciunt accusamus perspiciatis amet, voluptate tempore quidem ducimus.
+</p>
+<main [ngClass]="className">
+    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odit repellat cupiditate voluptas id rem dolore atque nisi similique error. Placeat nam ipsum consequatur aut recusandae exercitationem quasi fugiat eligendi dicta.
+</main>
+<button (click)="togglefun()">change color</button>
+<div [ngClass]=""></div>
+
+<p *ngIf="para;else data ">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolore veritatis iure voluptatem eius aspernatur amet suscipit beatae ex nesciunt explicabo, aut saepe labore esse, expedita optio, quidem minus maiores. Rem!</p>
+
+<ng-template #data>
+    <h1>hellow user</h1>
+</ng-template>
+
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>age</th>
+        <th>city</th>
+        <th>Is married</th>
+    </tr>
+    <tr *ngFor="let data of user" >
+        <td>{{data.name}}</td>
+        <td>{{data.age}}</td>
+        <td>{{data.city}}</td>
+        <td>{{data.ismarried}}</td>
+    </tr>
+</table>
+
+<div [ngSwitch]="apiStatus">
+    <p *ngSwitchCase="'sucess'">data fetching is done </p>
+    <p *ngSwitchCase="'pending'">data fetching is pending </p>
+    <p *ngSwitchCase="'error'">data fetching is a error </p>
+    <p *ngSwitchCase="'notreachable'">data fetching is notrechable</p>
+    <p *ngSwitchDefault>Unknown status</p>
+</div>
+
+@if(islogged){
+    <p>this is the one for a kind</p>
+}@else{
+    <p>koe baat nahi</p>
+}
+
+@for (hi of user; track hi.city){
+    <tr>
+        <td>{{hi.name}}</td>
+        <td>{{hi.age}}</td>
+        <td>{{hi.city}}</td>
+        <td>{{hi.ismarried}}</td>
+    </tr>
+}@empty{
+    <p>no data found</p>
+}
+
+@switch(apiStatus){
+    @case ('sucess'){
+        <p>sucess</p>
+    }
+    @case ('pending'){
+        <p>pending</p>
+    }
+    @default {
+        <h1>defalut</h1>
+    }
+}

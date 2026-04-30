@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="data-binding.css">
+
+</head>
+<body>
+   
+<!-- <p>data-binding works! in {{username}}</p>
+<h1>usercontact: {{userconatct}}</h1>
+<h2>isdisabled: {{isdisabled}}</h2>
+<h3>value: {{value}}</h3>
+<h2>usercity: {{user.usercity}}</h2>
+<h3>userdemo: {{user.userdemo}}</h3>
+<p [hidden]="h1hiding">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, esse laboriosam. Accusamus laudantium fugiat inventore quibusdam totam, numquam quod esse consequuntur dolor cupiditate voluptatem, perferendis ipsum provident, sapiente nulla molestias!</p>
+<img src="{{imgpath}}" alt="">
+<h1>{{Cardata.brand}}</h1>
+<h1>{{Cardata.color}}</h1>
+
+<!-- crete a boolean logled in and based on the value show message sucess or failed woth the help of the interpolation -->
+
+<!-- <p>{{logged?"login sucessful":"login failed"}}</p>
+<h1 [class]="className" >hiii</h1>
+<h1>{{username}}</h1> 
+<button (click)="clickhandel()">show user</button> -->
+<!-- <h1>{{inputval}}</h1>
+<input type=" text" placeholder="enter your input" (input)="handleinput($event)"> -->
+<h1>{{ title }}</h1>
+<input type="text" [disabled]="isActive">
+<button (click)="handleClick()">Click Me</button>
+<p [class.active]="isError">Hello Angular</p>
+<p [style.color]="isError ? 'red' : 'black'">
+</p>
+
+
+</body>
+</html>

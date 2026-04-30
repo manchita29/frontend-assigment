@@ -1,0 +1,8 @@
+@import 'tailwindcss';
+
+th,td,table,tr{
+    @apply border border-b-blue-900 text-center;
+}
+table{
+    @apply h-80 w-4xl m-auto;
+}

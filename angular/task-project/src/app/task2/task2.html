@@ -1,0 +1,25 @@
+<div class="p-4 bg-white shadow rounded text-center">
+
+  <h2 class="font-bold mb-2">
+    {{ audios[currentIndex].name }}
+  </h2>
+
+  <!-- Template Reference -->
+  <audio #audioRef [src]="audios[currentIndex].url"></audio>
+
+  <div class="mt-4 flex justify-center gap-4">
+    
+    <button (click)="prev(audioRef)" class="bg-gray-400 px-3 py-1 rounded">
+      Prev
+    </button>
+
+    <button (click)="playPause(audioRef)" class="bg-blue-500 text-white px-3 py-1 rounded">
+      {{ isPlaying ? 'Pause' : 'Play' }}
+    </button>
+
+    <button (click)="next(audioRef)" class="bg-gray-400 px-3 py-1 rounded">
+      Next
+    </button>
+
+  </div>
+</div>

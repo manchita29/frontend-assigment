@@ -1,0 +1,98 @@
+/* 🌟 Form Container */
+form {
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 25px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* 🏷 Heading */
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+/* 📦 Section spacing */
+section {
+  margin-bottom: 18px;
+}
+
+/* 🏷 Labels */
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #444;
+}
+
+/* ✏ Inputs */
+input[type="text"],
+input[type="email"],
+select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+}
+
+/* ✨ Focus effect */
+input:focus,
+select:focus {
+  border-color: #4CAF50;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.3);
+}
+
+/* 🔘 Radio & Checkbox */
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 6px;
+  margin-left: 10px;
+}
+
+/* 📄 Paragraphs */
+p {
+  margin-top: 15px;
+  font-weight: 600;
+  color: #555;
+}
+
+/* ⚠ Error message */
+small {
+  color: red;
+  font-size: 12px;
+}
+
+/* 🎯 Buttons */
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  margin-right: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Submit button */
+button[type="submit"] {
+  background: #4CAF50;
+  color: white;
+}
+
+button[type="submit"]:hover {
+  background: #45a049;
+}
+
+/* Reset button */
+button[type="reset"] {
+  background: #f44336;
+  color: white;
+}
+
+button[type="reset"]:hover {
+  background: #d32f2f;
+}
